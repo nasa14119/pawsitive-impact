@@ -1,29 +1,23 @@
 import { ImageDisplay } from "@components/HeroSection/HeroDesktop/ImageDisplay";
+import { MainContent } from "@components/HeroSection/HeroDesktop/MainContent";
 import { NextBtn, PrevBtn } from "@components/HeroSection/components/Controls";
-import { useCurrent } from "@components/HeroSection/hooks/useCurrent";
 import { useData } from "@components/HeroSection/hooks/useData";
 export function HeroDesktop({}) {
   const data = useData();
   if (!data || data.length <= 0) return null;
   return (
-    <section className="size-full p-2 grid md:grid-cols-[60%_1fr] lg:grid-cols-2 grid-rows-[100%] gap-2 max-w-screen overflow-scroll  group">
+    <section className="size-full lg:max-w-7xl mx-auto p-2 grid md:grid-cols-[60%_1fr] lg:grid-cols-2 grid-rows-[auto_1fr_auto] gap-2 overflow-scroll  group [scrollbar-width:none]">
+      <h1 className="md:hidden text-accent  text-center text-4xl font-bold ">
+        Eventos
+      </h1>
       <ImageDisplay />
-      <aside className=" flex flex-col ">
-        <Body />
-        <div className="flex justify-between mx-auto w-2/5 mt-auto mb-10">
+      <aside className=" flex flex-col  text-primary-900">
+        <MainContent />
+        <div className="absolute top-1/2 inset-x-0 -translate-y-1/2 md:translate-y-0 md:static flex justify-between mx-auto w-4/5 md:w-2/5 mb-10">
           <PrevBtn className="hover:scale-110 transition-transform duration-200 focus:scale-100" />
           <NextBtn className="hover:scale-110 transition-transform duration-200 focus:scale-100" />
         </div>
       </aside>
     </section>
-  );
-}
-function Body() {
-  const [{ description, title }] = useCurrent();
-  return (
-    <main>
-      <h2 className="text-center font-bold text-2xl text-accent">{title}</h2>
-      <p className="w-[60ch] mx-auto">{description}</p>
-    </main>
   );
 }
