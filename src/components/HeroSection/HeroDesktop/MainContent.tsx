@@ -9,10 +9,10 @@ export function MainContent() {
           Eventos
         </h1>
       </div>
-      <div className="flex flex-col justify-center items-center">
+      <div className="flex flex-col  items-center md:grid-rows-[auto_1fr_auto]">
         <h2 className="text-center text-4xl ">{title}</h2>
         <p className="w-[45ch] mx-auto text-center">{description}</p>
-        <div className="mt-10 bg-amber-500/20 h-64 aspect-14/9"></div>
+        <div className=" bg-amber-500/20 h-[260px] w-[400px] mt-auto"></div>
       </div>
     </main>
   );

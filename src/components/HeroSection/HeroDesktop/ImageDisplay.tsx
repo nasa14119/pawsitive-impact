@@ -11,12 +11,12 @@ function ImgGallery({ src }: { src: string[] }) {
       </picture>
       {/* Images Around */}
       <picture
-        className={`bg-amber-300 absolute left-5 md:left-2 w-40 aspect-9/16 top-2 rounded-4xl -rotate-12 md:-rotate-6 -z-50 overflow-hidden ${styles["left-img-gallery"]}`}
+        className={` absolute left-5 md:left-2 w-40 aspect-9/16 top-2 rounded-4xl -rotate-12 md:-rotate-6 -z-50 overflow-hidden ${styles["left-img-gallery"]}`}
       >
         <img className="size-full object-cover" src={src[1]} alt="" />
       </picture>
       <picture
-        className={`bg-amber-300 absolute right-5 md:right-0 w-40 aspect-9/16 bottom-0 rounded-4xl rotate-12 -z-40 overflow-hidden ${styles["right-img-gallery"]}`}
+        className={` absolute right-5 md:right-0 w-40 aspect-9/16 bottom-0 rounded-4xl rotate-12 -z-40 overflow-hidden ${styles["right-img-gallery"]}`}
       >
         <img src={src[2]} className="object-cover size-full" alt="" />
       </picture>
