@@ -1,19 +1,12 @@
 ---
-import "../styles/global.css";
 import { GalleryHome, HeroDesktop } from "@components/HeroSection";
 import { Calendar } from "@components/HeroSection/HeroDesktop/Calendar";
 import Nav from "@components/Nav.astro";
 import Title from "@components/Tittle.astro";
+import Base from "@layouts/Base.astro";
 ---
 
-<html lang="es" class="no-scrollbar">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <meta name="viewport" content="width=device-width,viewport-fit=cover" />
-
-    <title>Pawsitive Impact</title>
-  </head>
+<Base>
   <body class="overflow-x-hidden pb-5 sm:pb-0">
     <Nav />
     <div
@@ -31,4 +24,4 @@ import Title from "@components/Tittle.astro";
       <HeroDesktop client:idle />
     </div>
   </body>
-</html>
+</Base>
