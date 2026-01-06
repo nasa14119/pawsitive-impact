@@ -1,26 +1,18 @@
 ---
-import "../styles/global.css";
 import { GalleryHome, HeroDesktop } from "@components/HeroSection";
 import Nav from "@components/Nav.astro";
-import Tittle from "@components/Tittle.astro";
-import Meta from "@components/Meta.astro";
+import Title from "@components/Tittle.astro";
+import Base from "@layouts/Base.astro";
 ---
 
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
-    <meta name="viewport" content="width=device-width" />
-    <Meta />
-    <title>Pawsitive Impact</title>
-  </head>
-  <body class="overflow-x-hidden">
+<Base>
+  <body class="overflow-x-hidden pb-5 sm:pb-0">
     <Nav />
     <div
       class="h-dvh w-dvw grid flex-col justify-center items-center sm:hidden grid-rows-[12dvh_12dvh_1fr] grid-cols-1"
     >
-      <Tittle className="uppercase row-start-2"
-        ><Fragment slot="body">pawsitive impact</Fragment></Tittle
+      <Title className="uppercase row-start-2"
+        ><Fragment slot="body">pawsitive impact</Fragment></Title
       >
       <GalleryHome client:idle className="row-start-3" />
     </div>
@@ -28,4 +20,4 @@ import Meta from "@components/Meta.astro";
       <HeroDesktop client:idle />
     </div>
   </body>
-</html>
+</Base>
