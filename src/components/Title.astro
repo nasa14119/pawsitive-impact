@@ -7,5 +7,7 @@ const { className = "" } = Astro.props;
 
 <header class={`${className} flex justify-center items-center`}>
   <slot />
-  <h1 class="font-title px-2 text-primary text-2xl"><slot name="body" /></h1>
+  <h1 class="font-title px-2 text-primary text-2xl font-semibold">
+    <slot name="body" />
+  </h1>
 </header>
