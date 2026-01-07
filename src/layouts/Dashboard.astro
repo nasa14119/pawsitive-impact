@@ -1,0 +1,30 @@
+---
+import { SideMenu } from "@components/SideMenu";
+import Base from "@layouts/Base.astro";
+---
+
+<Base>
+  <body>
+    <SideMenu client:load />
+    <main class="w-full min-h-dvh"><slot /></main>
+  </body>
+</Base>
+<style>
+  @media (min-width: 764px) {
+    body {
+      display: grid;
+      grid-template-rows: 1fr;
+      grid-template-columns: minmax(300px, 25vw) 1fr;
+      grid-template-areas: "aside main";
+      min-height: 100dvh;
+    }
+    aside {
+      grid-area: aside;
+    }
+    main {
+      max-height: 100dvh;
+      overflow-y: scroll;
+      grid-area: main;
+    }
+  }
+</style>
