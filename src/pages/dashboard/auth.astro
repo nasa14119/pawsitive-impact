@@ -1,0 +1,33 @@
+---
+import horizontal from "@assets/backgrounds/auth-background.svg";
+import vertical from "@assets/backgrounds/auth-background-vertical.svg";
+import Base from "@layouts/Base.astro";
+import Image from "astro/components/Image.astro";
+import { FormAuth } from "@components/FormAuth";
+---
+
+<Base>
+  <body class="min-h-dvh">
+    <div class="fixed inset-0 -z-40">
+      <picture>
+        <source media="(min-width: 640px)" srcset={horizontal.src} />
+        <source media="(max-width: 639px)" srcset={vertical.src} />
+        <Image
+          src={vertical}
+          alt="background"
+          class="w-full object-cover sm:h-auto min-h-full"
+        />
+      </picture>
+    </div>
+    <main class="fixed inset-0 z-50 grid place-content-center">
+      <section
+        class="text-primary-900 w-[80vw] min-h-fit max-w-lg p-5 rounded-2xl sm:aspect-video bg-brand/50 backdrop-blur-lg shadow-2xs"
+      >
+        <FormAuth client:load />
+      </section>
+    </main>
+    <span class="fixed text-xs text-primary-900 right-5 bottom-5"
+      >* Esta pagina es solo para administradores</span
+    >
+  </body></Base
+>
