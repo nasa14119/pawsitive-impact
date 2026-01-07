@@ -1,4 +1,4 @@
-import { InputCustom } from "@components/Input";
+import { InputCustom } from "@components/Dashboard/Input";
 import { useRef } from "react";
 
 export function FormAuth() {

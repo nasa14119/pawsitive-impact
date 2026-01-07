@@ -1,4 +1,4 @@
-import { Row } from "@components/SideMenu/components/Row";
+import { Row } from "./Row";
 import { RiArrowRightSLine } from "@remixicon/react";
 import { useState } from "react";
 import { tw } from "src/utils";

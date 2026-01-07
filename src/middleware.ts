@@ -5,7 +5,7 @@ export const onRequest = defineMiddleware((ctx, next) => {
   if (!pathname.startsWith("/dashboard") || pathname === PATH_LOGIN)
     return next();
   // TODO: protect route
-  if (pathname === "/dashboard") return next();
+  if (pathname.startsWith("/dashboard")) return next();
   if (pathname.startsWith("/dashboard")) {
     return ctx.redirect(PATH_LOGIN);
   }

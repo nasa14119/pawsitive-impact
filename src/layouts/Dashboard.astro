@@ -1,12 +1,16 @@
 ---
-import { SideMenu } from "@components/SideMenu";
+import { SideMenu } from "@components/Dashboard/SideMenu";
+import Header from "@components/Dashboard/Header.astro";
 import Base from "@layouts/Base.astro";
 ---
 
 <Base>
   <body>
     <SideMenu client:load />
-    <main class="w-full min-h-dvh"><slot /></main>
+    <main class="w-full min-h-dvh relative">
+      <Header />
+      <slot />
+    </main>
   </body>
 </Base>
 <style>
@@ -24,6 +28,8 @@ import Base from "@layouts/Base.astro";
     main {
       max-height: 100dvh;
       overflow-y: scroll;
+      display: grid;
+      grid-template-rows: max-content 1fr;
       grid-area: main;
     }
   }
