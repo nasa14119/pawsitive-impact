@@ -2,11 +2,13 @@
 import { SideMenu } from "@components/Dashboard/SideMenu";
 import Header from "@components/Dashboard/Header.astro";
 import Base from "@layouts/Base.astro";
+import { ClientRouter } from "astro:transitions";
 ---
 
 <Base>
+  <ClientRouter />
   <body>
-    <SideMenu client:load />
+    <SideMenu client:load transition:persist />
     <main class="w-full min-h-dvh relative">
       <Header />
       <slot />
