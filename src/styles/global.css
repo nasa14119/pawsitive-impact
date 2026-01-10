@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "tailwindcss-animate";
 @font-face {
   font-family: Arimo;
   font-style: normal;
@@ -19,6 +20,7 @@
   --text: hsl(0, 0, 10);
   --font-title: Sora;
   --font-main: Arimo, sans-serif;
+  --color-primary-200: #ead5ca;
   --color-primary: #c85c13;
   --color-primary-900: #823b0c;
   --color-brand: #fdba32;
