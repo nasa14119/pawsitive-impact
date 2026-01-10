@@ -7,9 +7,8 @@ import {
 import { tw } from "src/utils";
 type Props = {
   body: string;
-  name: string;
+  name?: string;
   className?: any;
-  setValue: (inp: string) => void;
 } & Omit<ComponentProps<"input">, "className">;
 function nomralizeClassName(
   cn: string | Record<string, string>
@@ -19,22 +18,7 @@ function nomralizeClassName(
   if ("label" in cn) return cn;
   return { ...cn, label: "" };
 }
-export function InputCustom({
-  body,
-  setValue,
-  className,
-  name,
-  value,
-  ...rest
-}: Props) {
-  const [text, setText] = useState(value);
-  const handleChange: ChangeEventHandler = (
-    e: ChangeEvent<HTMLInputElement>
-  ) => {
-    const value = e.target.value;
-    setValue(value);
-    setText(value);
-  };
+export function InputCustom({ body, className, name, value, ...rest }: Props) {
   const { label, root } = nomralizeClassName(className);
   return (
     <label className={tw("relative block w-full", label)}>
@@ -42,8 +26,6 @@ export function InputCustom({
         type="text"
         name={name}
         autoComplete={name}
-        value={text}
-        onChange={handleChange}
         className={tw(
           "peer bg-white/20 px-5 pt-6 pb-3 rounded-xl w-full focus:outline-0 focus:bg-white/40 caret-primary-900",
           root

@@ -1,30 +1,25 @@
 import { InputCustom } from "@components/Dashboard/Input";
 import { useRef } from "react";
-
+import { useForm, type SubmitHandler } from "react-hook-form";
+type FormDataType = {
+  user: string;
+  password: string;
+};
 export function FormAuth() {
-  const formData = useRef({
-    user: "",
-    password: "",
-  });
-  const handleInput = (name: keyof (typeof formData)["current"]) => {
-    return (val: string) => {
-      formData.current[name] = val;
-    };
+  const { register, handleSubmit } = useForm<FormDataType>();
+  const onSubmit: SubmitHandler<FormDataType> = (...rest) => {
+    console.log(rest);
   };
   return (
     <form
       action=""
-      onSubmit={(e) => {
-        e.preventDefault();
-        console.log(formData.current);
-      }}
       className="size-full flex flex-col justify-evenly gap-5 sm:gap-0"
+      onSubmit={handleSubmit(onSubmit)}
     >
-      <InputCustom body="usuario" name="user" setValue={handleInput("user")} />
+      <InputCustom body="usuario" {...register("user", { required: true })} />
       <InputCustom
         body="contraseña"
-        name="password"
-        setValue={handleInput("password")}
+        {...register("password", { required: true })}
       />
       <button className="bg-accent/50 rounded-4xl w-full px-2 py-4 text-white focus:outline-0 focus:bg-accent focus:border-0 duration-200 ease-out transition-all">
         Login
