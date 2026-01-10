@@ -11,16 +11,22 @@
   "dependencies": {
     "@astrojs/react": "4.4.2",
     "@formkit/tempo": "^0.1.2",
+    "@radix-ui/react-dialog": "^1.1.15",
     "@remixicon/react": "^4.8.0",
     "@tailwindcss/vite": "^4.1.15",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.2",
     "astro": "5.16.4",
     "clsx": "^2.1.1",
+    "lucide-react": "^0.562.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "react-hook-form": "^7.70.0",
     "tailwind-merge": "^3.3.1",
     "tailwindcss": "^4.1.15",
     "zustand": "5.0.8"
+  },
+  "devDependencies": {
+    "tailwindcss-animate": "^1.0.7"
   }
 }
