@@ -9,7 +9,9 @@
     "paths": {
       "@components/*": ["src/components/*"],
       "@layouts/*": ["src/layouts/*"],
-      "@assets/*": ["src/assets/*"]
+      "@assets/*": ["src/assets/*"],
+      "@db/*": ["src/db/*"],
+      "@db/types": ["src/db/types.ts"]
     }
   }
 }
