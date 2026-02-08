@@ -1,7 +1,7 @@
 import Arrow from "@assets/Arrow.jsx";
 import { useNextFn, usePrevFn } from "@components/HeroSection/store";
 import { useRef, type HTMLAttributes, type MouseEventHandler } from "react";
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 type Props = { className?: string } & HTMLAttributes<HTMLButtonElement>;
 function Btn({
   className,
@@ -18,9 +18,9 @@ function Btn({
         }, 100);
         onClick && onClick(e);
       }}
-      className={tw(
+      className={cn(
         "size-10 text-white p-5 rounded-full bg-brand grid place-content-center z-10 focus:outline-2 focus:outline-brand/80 transition-all duration-200 ease-linear",
-        className
+        className,
       )}
       {...rest}
     >
@@ -36,7 +36,7 @@ export function NextBtn({ className, onClick, ...rest }: Props) {
   };
   return (
     <Btn
-      className={tw("rotate-180", className)}
+      className={cn("rotate-180", className)}
       onClick={handleClick}
       {...rest}
     />
@@ -48,5 +48,5 @@ export function PrevBtn({ className, onClick, ...rest }: Props) {
     onClick && onClick(e);
     prev();
   };
-  return <Btn className={tw("", className)} onClick={handleClick} {...rest} />;
+  return <Btn className={cn("", className)} onClick={handleClick} {...rest} />;
 }

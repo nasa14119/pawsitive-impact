@@ -1,7 +1,7 @@
 import { Row } from "./Row";
 import { RiArrowRightSLine } from "@remixicon/react";
 import { useState } from "react";
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 
 export function ContentMenu() {
   const [isOpen, setState] = useState(false);
@@ -11,7 +11,7 @@ export function ContentMenu() {
       className="cursor-pointer select-none"
     >
       <RiArrowRightSLine
-        className={tw("size-8 transition-all duration-200 ease-out", {
+        className={cn("size-8 transition-all duration-200 ease-out", {
           "rotate-90": isOpen,
         })}
       />

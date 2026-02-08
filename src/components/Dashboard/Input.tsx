@@ -4,14 +4,14 @@ import {
   type ChangeEventHandler,
   type ComponentProps,
 } from "react";
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 type Props = {
   body: string;
   name?: string;
   className?: any;
 } & Omit<ComponentProps<"input">, "className">;
 function nomralizeClassName(
-  cn: string | Record<string, string>
+  cn: string | Record<string, string>,
 ): Record<string, string> {
   if (!cn) return { root: "", label: "" };
   if (typeof cn === "string") return { root: cn, label: "" };
@@ -21,14 +21,14 @@ function nomralizeClassName(
 export function InputCustom({ body, className, name, value, ...rest }: Props) {
   const { label, root } = nomralizeClassName(className);
   return (
-    <label className={tw("relative block w-full", label)}>
+    <label className={cn("relative block w-full", label)}>
       <input
         type="text"
         name={name}
         autoComplete={name}
-        className={tw(
+        className={cn(
           "peer bg-white/20 px-5 pt-6 pb-3 rounded-xl w-full focus:outline-0 focus:bg-white/40 caret-primary-900",
-          root
+          root,
         )}
         placeholder=" "
         {...rest}

@@ -1,6 +1,6 @@
 import { parse, format, isAfter } from "@formkit/tempo";
 import { useRef } from "react";
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 const DATE_FORMAT = "D/M/YY";
 const date_future = (date: string | null): boolean => {
   if (!date) return false;
@@ -13,7 +13,7 @@ type Props = {
 };
 let className_ = "text-center py-2 w-fit mx-auto px-5 rounded-4xl mb-2";
 export function GalleryBtn({ date = null, className = "" }: Props) {
-  className_ = tw(className_, className);
+  className_ = cn(className_, className);
   const isFuture = useRef<boolean>(date_future(date));
   if (date === null || !isFuture.current)
     return (

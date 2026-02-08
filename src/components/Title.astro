@@ -1,5 +1,5 @@
 ---
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 
 interface Props {
   className?: string;
@@ -7,7 +7,7 @@ interface Props {
 const { className = "" } = Astro.props;
 ---
 
-<header class={tw("flex justify-center items-center", className)}>
+<header class={cn("flex justify-center items-center", className)}>
   <slot />
   <h1 class="font-title px-2 text-primary text-2xl font-semibold">
     <slot name="body" />

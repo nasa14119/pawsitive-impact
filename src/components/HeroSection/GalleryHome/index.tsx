@@ -5,7 +5,7 @@ import type {
   ContentItem,
   StateDirections,
 } from "@components/HeroSection/types";
-import { tw } from "src/utils";
+import { cn } from "src/utils";
 import { useData } from "@components/HeroSection/hooks/useData";
 import { usePhoneOnly } from "@components/HeroSection/hooks/usePhoneOnly";
 import { useCurrent } from "@components/HeroSection/hooks/useCurrent";
@@ -56,9 +56,9 @@ function Display({ className }: Props) {
     <section
       key={current.title}
       ref={container}
-      className={tw(
+      className={cn(
         className,
-        "relative h-full w-full overflow-x-hidden select-none *:max-h-[70dvh]"
+        "relative h-full w-full overflow-x-hidden select-none *:max-h-[70dvh]",
       )}
     >
       <NextBtn
