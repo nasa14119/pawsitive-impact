@@ -9,7 +9,7 @@ export function SideMenu() {
       <ul className="bg-primary/20 text-primary-900 font-normal font-title size-full flex flex-col p-5 rounded-3xl *:capitalize text-xl gap-y-5">
         <a href="/dashboard">
           <Row>
-            <RiDashboardFill className="size-8" />
+            <RiDashboardFill className="size-8 " />
             <h1 className="font-bold text-2xl uppercase">Admin Panel</h1>
           </Row>
         </a>

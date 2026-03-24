@@ -1,0 +1,23 @@
+@reference "src/styles/global.css";
+.container-group {
+  & {
+    padding-inline: 0px;
+    --yoopta-ui-floating-toolbar-button-min-width: 24px;
+    --yoopta-ui-floating-toolbar-button-min-height: 24px;
+    --yoopta-ui-floating-toolbar-button-hover: var(--color-gray-200);
+  }
+  :global(.yoopta-ui-floating-toolbar-group) {
+    padding-block: 0;
+    height: 100%;
+  }
+  :global(.yoopta-ui-floating-toolbar-button) {
+    padding-block: 0;
+  }
+  :global(.yoopta-ui-floating-toolbar-button)[data-active="true"] {
+    background: theme(--color-gray-100);
+    color: black;
+  }
+  :global(.yoopta-ui-floating-toolbar-button) > svg {
+    @apply size-4;
+  }
+}

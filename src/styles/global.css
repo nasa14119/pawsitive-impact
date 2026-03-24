@@ -16,7 +16,7 @@
 }
 @theme {
   --breakpoint-md: 780px;
-  --background: hsl(0 0 95);
+  --color-background: hsl(0 0 95);
   --text: hsl(0, 0, 10);
   --font-title: Sora;
   --font-main: Arimo, sans-serif;
@@ -29,8 +29,11 @@
 body {
   font-weight: 400;
   font-family: var(--font-main);
-  background: var(--background);
+  background: theme(--color-background);
   color: var(--text);
+}
+* {
+  scrollbar-color: theme(--color-primary) theme(--color-background);
 }
 .no-scrollbar {
   scrollbar-width: none;
