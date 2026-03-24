@@ -14,6 +14,7 @@
         "@types/react": "^19.2.2",
         "@types/react-dom": "^19.2.2",
         "@yoopta/editor": "^6.0.2",
+        "@yoopta/headings": "^6.0.2",
         "@yoopta/link": "^6.0.2",
         "@yoopta/marks": "^6.0.2",
         "@yoopta/paragraph": "^6.0.2",
@@ -433,6 +434,8 @@
     "@vitejs/plugin-react": ["@vitejs/plugin-react@4.7.0", "", { "dependencies": { "@babel/core": "^7.28.0", "@babel/plugin-transform-react-jsx-self": "^7.27.1", "@babel/plugin-transform-react-jsx-source": "^7.27.1", "@rolldown/pluginutils": "1.0.0-beta.27", "@types/babel__core": "^7.20.5", "react-refresh": "^0.17.0" }, "peerDependencies": { "vite": "^4.2.0 || ^5.0.0 || ^6.0.0 || ^7.0.0" } }, "sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn3aufeCsitijs3+f2NsrPtlAWIR6OPiqljl96GVCUbLe0HyqIpVaoA=="],
 
     "@yoopta/editor": ["@yoopta/editor@6.0.2", "", { "dependencies": { "eventemitter3": "^5.0.1", "immer": "^10.0.3", "is-hotkey": "^0.2.0", "lodash.clonedeep": "^4.5.0", "validator": "^13.12.0" }, "peerDependencies": { "react": ">=18.2.0", "react-dom": ">=18.2.0", "slate": "^0.120.0", "slate-dom": "^0.119.0", "slate-react": "^0.120.0" } }, "sha512-Rem9JvpjxNZ1XhSpvsTE13l+rYkZU5ttBTb72UqEknUIqEQRNmQm5AtCPUGmlJW3014TSXNbAwqyBLwTxYH6OQ=="],
+
+    "@yoopta/headings": ["@yoopta/headings@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-BmDs+PsqnsPkQj6VXU5FvewJNhL6dyJO81C4/Ct+7kOd74yDjs/XDzfaiJ+faFd/h6fw5aMSYVmjEQg3eb73FA=="],
 
     "@yoopta/link": ["@yoopta/link@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-eh35apoufLXhiSuphK0rd6PUM96iNIRNgpInpZQBbZCZebqKvzZhOgDGgPlraYY+4lPrmbo2haMCibc/uEQAoA=="],
 

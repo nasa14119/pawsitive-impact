@@ -18,6 +18,7 @@
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.2",
     "@yoopta/editor": "^6.0.2",
+    "@yoopta/headings": "^6.0.2",
     "@yoopta/link": "^6.0.2",
     "@yoopta/marks": "^6.0.2",
     "@yoopta/paragraph": "^6.0.2",
