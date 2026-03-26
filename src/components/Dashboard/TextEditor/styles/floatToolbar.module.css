@@ -20,4 +20,7 @@
   :global(.yoopta-ui-floating-toolbar-button) > svg {
     @apply size-4;
   }
+  :global(.yoopta-ui-floating-toolbar-separator) {
+    @apply h-4;
+  }
 }

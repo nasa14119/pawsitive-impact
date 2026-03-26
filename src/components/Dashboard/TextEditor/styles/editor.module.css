@@ -4,6 +4,22 @@
     width: 100%;
     @apply cursor-pointer p-5;
   }
+  & *:global(.yoopta-placeholder)::after {
+    content: attr(data-placeholder);
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    opacity: 0.1;
+    white-space: nowrap;
+    user-select: none;
+    @apply italic w-fit text-sm px-2;
+  }
+  *[data-element-type="numbered-list"] *:global(.yoopta-placeholder)::after,
+  ul *:global(.yoopta-placeholder)::after {
+    @apply ml-8;
+  }
   :global(.yoopta-block) {
     @apply min-h-8 py-1 px-2 caret-neutral-900/20 my-1;
   }
@@ -12,6 +28,25 @@
   }
   :global(.yoopta-block) *:focus-visible {
     outline: none;
+  }
+  :global(.yoopta-align-right) {
+    text-align: right;
+  }
+  :global(.yoopta-align-right) *:global(.yoopta-placeholder)::after {
+    @apply left-auto right-0;
+  }
+  :global(.yoopta-align-center) {
+    text-align: center;
+  }
+  :global(.yoopta-align-center) *:global(.yoopta-placeholder)::after {
+    transform: translate(-50%, -50%);
+    @apply left-1/2 right-auto;
+  }
+  ul {
+    @apply ml-6 leading-7 list-["-_"] px-0;
+  }
+  ul li {
+    @apply ml-2;
   }
   h2,
   h3 {

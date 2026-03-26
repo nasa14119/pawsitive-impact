@@ -16,6 +16,7 @@
         "@yoopta/editor": "^6.0.2",
         "@yoopta/headings": "^6.0.2",
         "@yoopta/link": "^6.0.2",
+        "@yoopta/lists": "^6.0.2",
         "@yoopta/marks": "^6.0.2",
         "@yoopta/paragraph": "^6.0.2",
         "@yoopta/ui": "^6.0.2",
@@ -438,6 +439,8 @@
     "@yoopta/headings": ["@yoopta/headings@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-BmDs+PsqnsPkQj6VXU5FvewJNhL6dyJO81C4/Ct+7kOd74yDjs/XDzfaiJ+faFd/h6fw5aMSYVmjEQg3eb73FA=="],
 
     "@yoopta/link": ["@yoopta/link@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-eh35apoufLXhiSuphK0rd6PUM96iNIRNgpInpZQBbZCZebqKvzZhOgDGgPlraYY+4lPrmbo2haMCibc/uEQAoA=="],
+
+    "@yoopta/lists": ["@yoopta/lists@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-2GUIHlaWCbTTh99nHdMV8kEJD+CY2Q3QWT4nIxhK6uQrv6iL9LjcCxMukob30nrlznYyuNiqpPMWtUhlts5eXA=="],
 
     "@yoopta/marks": ["@yoopta/marks@6.0.2", "", { "peerDependencies": { "@yoopta/editor": "6.0.2", "react": ">=18.2.0", "react-dom": ">=18.2.0" } }, "sha512-jkiVKnpzJUIgyRhmSdflSRz0CGybqPWGTVEzYp7s0OGAlLQNeXnUxRuDOE3WVrYUzyIqziSRjggUCkGWhqGN5Q=="],
 
