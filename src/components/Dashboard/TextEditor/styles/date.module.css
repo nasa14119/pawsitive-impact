@@ -1,0 +1,58 @@
+@reference "src/styles/global.css";
+.main-container {
+  @apply flex text-sm items-center justify-start gap-x-2 pl-5 overflow-visible;
+}
+.main-container label {
+  --color-danger: var(--color-accent);
+  --color-idle: var(--color-gray-300);
+  position: relative;
+  @apply before:absolute;
+}
+.main-container label[data-active="false"] {
+  --lable-color: var(--color-idle);
+}
+.main-container label[data-active="true"] {
+  --lable-color: var(--color-danger);
+}
+.main-container label::before {
+  height: 2px;
+  inset-inline: 0;
+  background-color: var(--lable-color);
+  @apply w-full -bottom-1 rounded-full;
+}
+.main-container input {
+  width: 3ch;
+  @apply focus:outline-0 placeholder:text-neutral-300 caret-neutral-300  text-center focus:placeholder:opacity-0;
+}
+@keyframes enter-animation {
+  from {
+    transform: translateX(-50%) translateY(2px);
+  }
+  to {
+    transform: translateX(-50%) translateY(0);
+  }
+}
+.main-container :global(.error) {
+  left: 50%;
+  z-index: 50;
+  animation: 125ms enter-animation forwards ease;
+  transform: translateX(50%);
+  max-width: 65ch;
+  width: max-content; /* important */
+  white-space: normal; /* allow wrapping */
+  word-break: break-word;
+  background-color: var(--lable-color);
+  @apply absolute -top-5 px-1 rounded-sm  text-white text-xs;
+}
+@keyframes enter-first {
+  from {
+    transform: translateY(2px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+.error-first + span {
+  left: 0 !important;
+  animation: 125ms enter-first forwards ease !important ;
+}

@@ -25,6 +25,33 @@ export function FloatingToolbar() {
       <YooptaToolbar.Content className={styles["container-group"]}>
         <YooptaToolbar.Group>
           <YooptaToolbar.Button
+            onClick={() => Marks.toggle(editor, { type: "bold" })}
+            active={Marks.isActive(editor, { type: "bold" })}
+          >
+            <Bold />
+          </YooptaToolbar.Button>
+          <YooptaToolbar.Button
+            onClick={() => Marks.toggle(editor, { type: "italic" })}
+            active={Marks.isActive(editor, { type: "italic" })}
+          >
+            <Italic />
+          </YooptaToolbar.Button>
+          <YooptaToolbar.Button
+            onClick={() => Marks.toggle(editor, { type: "underline" })}
+            active={Marks.isActive(editor, { type: "underline" })}
+          >
+            <Underline />
+          </YooptaToolbar.Button>
+          <YooptaToolbar.Button
+            onClick={() => Marks.toggle(editor, { type: "strike" })}
+            active={Marks.isActive(editor, { type: "strike" })}
+          >
+            <Strikethrough />
+          </YooptaToolbar.Button>
+        </YooptaToolbar.Group>
+        <YooptaToolbar.Separator />
+        <YooptaToolbar.Group>
+          <YooptaToolbar.Button
             onClick={() => {
               Blocks.toggleBlock(editor, "Paragraph");
             }}
@@ -55,33 +82,6 @@ export function FloatingToolbar() {
             active={block.type === "BulletedList"}
           >
             <List />
-          </YooptaToolbar.Button>
-        </YooptaToolbar.Group>
-        <YooptaToolbar.Separator />
-        <YooptaToolbar.Group>
-          <YooptaToolbar.Button
-            onClick={() => Marks.toggle(editor, { type: "bold" })}
-            active={Marks.isActive(editor, { type: "bold" })}
-          >
-            <Bold />
-          </YooptaToolbar.Button>
-          <YooptaToolbar.Button
-            onClick={() => Marks.toggle(editor, { type: "italic" })}
-            active={Marks.isActive(editor, { type: "italic" })}
-          >
-            <Italic />
-          </YooptaToolbar.Button>
-          <YooptaToolbar.Button
-            onClick={() => Marks.toggle(editor, { type: "underline" })}
-            active={Marks.isActive(editor, { type: "underline" })}
-          >
-            <Underline />
-          </YooptaToolbar.Button>
-          <YooptaToolbar.Button
-            onClick={() => Marks.toggle(editor, { type: "strike" })}
-            active={Marks.isActive(editor, { type: "strike" })}
-          >
-            <Strikethrough />
           </YooptaToolbar.Button>
         </YooptaToolbar.Group>
         <YooptaToolbar.Separator />
